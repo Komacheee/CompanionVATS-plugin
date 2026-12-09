@@ -4,7 +4,7 @@ The source of `CompanionVATS.dll`, the xNVSE plugin that ships with the **Compan
 Vegas and Tale of Two Wastelands. The mod lets you aim at an enemy, press a key, and have your companions run a
 VATS-style attack of their own, shown over their shoulder.
 
-- The mod (download, install, requirements): **[Companion VATS on Nexus Mods](https://www.nexusmods.com/newvegas/mods/XXXXX)**
+- The mod (download, install, requirements): **[Companion VATS on Nexus Mods](https://www.nexusmods.com/newvegas/mods/100970)**
 - This repository holds the plugin only. The mod's scripts, menus and settings ship on Nexus.
 
 ## What the plugin does
